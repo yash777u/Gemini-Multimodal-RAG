@@ -1,0 +1,10 @@
+google-generativeai
+python-dotenv
+PyPDF2
+pandas
+openpyxl
+pillow
+rich
+streamlit
+watchdog
+
